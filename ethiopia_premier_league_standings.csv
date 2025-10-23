@@ -1,0 +1,21 @@
+position,team,played,wins,draws,losses,goals_for,goals_against,goal_diff,points
+1,Sidama Bunna SC,1,1,0,0,4,1,3,3
+2,Bahir Dar City FC,1,1,0,0,3,1,2,3
+3,Hawassa City SC,1,1,0,0,2,0,2,3
+4,Ethiopian Electricity,1,1,0,0,1,0,1,3
+5,Defense Force S.C,1,1,0,0,1,0,1,3
+6,Saint George SC,1,1,0,0,1,0,1,3
+7,Shire Endaselassie,1,1,0,0,1,0,1,3
+8,Arba Minch City,1,0,1,0,1,1,0,1
+9,Ethiopia NIGD Bank,1,0,1,0,1,1,0,1
+10,Fasil City SC,1,0,1,0,1,1,0,1
+11,Negelle Arsi,1,0,1,0,1,1,0,1
+12,Adama City FC,1,0,1,0,0,0,0,1
+13,Ethiopian Insurance,1,0,1,0,0,0,0,1
+14,Ethiopia Coffee SC,1,0,0,1,0,1,-1,0
+15,Mekelle 70 Enderta FC,1,0,0,1,0,1,-1,0
+16,Sheger Ketema,1,0,0,1,0,1,-1,0
+17,Wolaita Dicha SC,1,0,0,1,0,1,-1,0
+18,Hadiya Hossana FC,1,0,0,1,1,3,-2,0
+19,Dire Dawa City FC,1,0,0,1,0,2,-2,0
+20,Welwalu Adigrat,1,0,0,1,1,4,-3,0
